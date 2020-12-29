@@ -16,7 +16,7 @@ Q: Could you implement a settings menu so that we can choose what to un-limit?
 A: It's potentially a great idea, but at the moment I have no plans for it.
 
 //Not a frequently asked question, just something I thought I'd add
-Q: I use a mod that adds a new skill type (such as android surgery etc) that is limited in how much a capacity can effect it any chance of compatibility?
+Q: I use a mod that adds a new skill type that is limited in how much a capacity can effect it any chance of compatibility?
 A: By all means, make an issue on the GitHub linking said mod, and I would love to add compatibility.
 
 Q: I have a problem not listed here, or question not listed here.
