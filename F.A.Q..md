@@ -7,7 +7,7 @@ Q: *insert mechanic or change* seems unbalanced or unrealistic, I don't like it
 A: Not a question, however this mod is only intended to be quasi-realistic and has no regard for balance, if you think there's a feature outside the scope of the mod, please make an issue on the GitHub, and please be respectful about it.
 
 Q: Why isn't trade price improvement un-capped?  
-A: This is an inherent problem with rimworld, something about trade prices means that a trade price improvement above a certain level will cause trade prices to become exceptionally odd, this is so easy to achieve that when I had uncapped trade price improvement it only took like two bionics to completely ruin trade prices.
+A: This is an inherent problem with rimworld, something about trade prices means that a trade price improvement above a certain level will cause trade prices to become exceptionally odd, this is so easy to achieve that when I had uncapped trade price improvement it only took like two bionics to completely ruin trade prices. I have no idea if this is Mod-Solvable but it definitely isn't something I can solve atm.
 
 Q: There are still things like point curves on skills like cooking, is this a bug?
 A: No, This mod doesn't touch soft caps like post process curves, the reason for this is that I tried to keep this mod from touching the natural progression of a skill (for instance the importance of a capacity on a skill, the rate of its growth etc.) and I currently don't have a way of un-limiting post process curves without changing the progression of the skill. I may attempt to fix this at another time, or release a version of the mod that removes the caps, I'm not sure.
