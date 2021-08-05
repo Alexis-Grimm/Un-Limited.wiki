@@ -13,7 +13,7 @@ Q: There are still things like point curves on skills like cooking, is this a bu
 A: No, This mod doesn't touch soft caps like post process curves, the reason for this is that I tried to keep this mod from touching the natural progression of a skill (for instance the importance of a capacity on a skill, the rate of its growth etc.) and I currently don't have a way of un-limiting post process curves without changing the progression of the skill. I may attempt to fix this at another time, or release a version of the mod that removes the caps, I'm not sure.
 
 Q: Could you implement a settings menu so that we can choose what to un-limit?
-A: It's potentially a great idea, but at the moment I have no plans for it.
+A: It's potentially a great idea, and I am currently working on it in my free time, but understand that it does require me to learn C# and all the associated components of modding in a mod menu. It will be done when it's done.
 
 //Not a frequently asked question, just something I thought I'd add
 Q: I use a mod that adds a new skill type that is limited in how much a capacity can effect it any chance of compatibility?
