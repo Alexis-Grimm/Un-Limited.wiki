@@ -8,7 +8,7 @@ Combat Stats:
 * MeleeDodgeChance_Caps
 * ShootingAccuracyPawn_Caps
 
-tats Pawns General:
+Stats Pawns General:
 * ForagedNutrition_Caps
 
 Stats Pawns Social:
