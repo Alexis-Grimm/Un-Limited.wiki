@@ -12,6 +12,9 @@ A: This is an inherent problem with rimworld, something about trade prices means
 Q: There are still things like point curves on skills like cooking, is this a bug?
 A: No, This mod doesn't touch soft caps like post process curves, the reason for this is that I tried to keep this mod from touching the natural progression of a skill (for instance the importance of a capacity on a skill, the rate of its growth etc.) and I currently don't have a way of un-limiting post process curves without changing the progression of the skill. I may attempt to fix this at another time, or release a version of the mod that removes the caps, I'm not sure.
 
+Q: What does this mod alter?
+A: See the [Stat List](https://github.com/Alexis-Grimm/Un-Limited/wiki/Stat-List) which contains a list of every stat this touches. If you don't want a change just disable it in the settings menu, and if you want one of the changes not enabled by default just enable it there.
+
 //Not a frequently asked question, just something I thought I'd add
 Q: I use a mod that adds a new skill type that is limited in how much a capacity can effect it any chance of compatibility?
 A: By all means, make an issue on the GitHub linking said mod, and I would love to add compatibility.
