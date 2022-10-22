@@ -1,56 +1,57 @@
 A list of all the stats that this mod alters:
 
 Stats Apparel:
-* ArmorRatingBase_Max
+* ArmorRatingBase Max Value
 
 Combat Stats:
-* MeleeHitChance_Caps
-* MeleeDodgeChance_Caps
-* ShootingAccuracyPawn_Caps
+* MeleeHitChance Capacity Limits
+* MeleeDodgeChance Capacity Limits
+* ShootingAccuracyPawn Capacity Limits
+* MortorMissRadiusFactor Capacity Limits
 
 Stats Pawns General:
-* ForagedNutrition_Caps
+* ForagedNutrition Capacity Limits
 
 Stats Pawns Social:
-* NegotiationAbility_Caps
-* ArrestSuccessChance_Caps
-* SocialImpact_Caps
-* TameAnimalChance_Caps
-* TrainAnimalChance_Caps
+* NegotiationAbility Capacity Limits
+* ArrestSuccessChance Capacity Limits
+* SocialImpact Capacity Limits
+* TameAnimalChance Capacity Limits
+* TrainAnimalChance Capacity Limits
 
 Stats Pawn Work General:
-* MiningSpeed_Caps
-* DeepDrillingSpeed_Caps
-* MiningYield_Max, default unchanged
-* MiningYield_Caps
-* SmoothingSpeed_Caps
-* ResearchSpeed_Caps
-* AnimalGatherSpeed_Caps
-* AnimalGatherYield_Max, default unchanged
-* AnimalGatherYield_Caps
-* PlantWorkSpeed_Caps
-* PlantHarvestYield_Max
-* PlantHarvestYield_Caps
-* DrugHarvestYield_Max
-* ConstructionSpeed_Caps
-* ConstructSuccessChance_Caps
-* ConstructSuccessChance_Max
-* FixSuccessChance_Caps
-* FixSuccessChance_Max
+* MiningSpeed Capacity Limits
+* DeepDrillingSpeed Capacity Limits
+* MiningYield Max Value, default unchanged
+* MiningYield Capacity Limits
+* SmoothingSpeed Capacity Limits
+* ResearchSpeed Capacity Limits
+* AnimalGatherSpeed Capacity Limits
+* AnimalGatherYield Max Value, default unchanged
+* AnimalGatherYield Capacity Limits
+* PlantWorkSpeed Capacity Limits
+* PlantHarvestYield Max Value
+* PlantHarvestYield Capacity Limits
+* DrugHarvestYield Capacity Limits
+* ConstructionSpeed Capacity Limits
+* ConstructSuccessChance Capacity Limits
+* ConstructSuccessChance Max Value
+* FixSuccessChance Capacity Limits
+* FixSuccessChance Max Value
 
 Stats Pawn Work Medical:
-* TendSpeed_Caps
-* TendQuality_Caps
-* OperationSpeed_Caps
-* SurgerySuccessChance_Caps
+* TendSpeed Capacity Limits
+* TendQuality Capacity Limits
+* OperationSpeed Capacity Limits
+* SurgerySuccessChance Capacity Limits
 
 Stats Pawn Work Recipes:
-* SmeltingSpeed_Caps
-* GeneralLaborSpeed_Caps
-* DrugSynthesisSpeed_Caps
-* CookSpeed_Caps
-* DrugCookingSpeed_Caps
-* ButcherySpeed_Caps
-* ButcheryEfficiency_Caps
-* ButcheryEfficiencyFlesh_Max, default unchanged
-* ButcheryEfficiencyMechanoid_Max, default unchanged
+* SmeltingSpeed Capacity Limits
+* GeneralLaborSpeed Capacity Limits
+* DrugSynthesisSpeed Capacity Limits
+* CookSpeed Capacity Limits
+* DrugCookingSpeed Capacity Limits
+* ButcherySpeed Capacity Limits
+* ButcheryEfficiency Capacity Limits
+* ButcheryEfficiencyFlesh Max Value, default unchanged
+* ButcheryEfficiencyMechanoid Max Value, default unchanged
